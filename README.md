@@ -6,8 +6,8 @@ Strategic planning and execution hub for our team's XPRIZE competition efforts.
 
 | Member | Strengths | Background |
 |---|---|---|
-| **Aditya Prabhu** | Hardware, environmental sensing, field deployment | Custom sensors at Canopy Systems; Alure LLC (Japanese beetle traps); grow-shelf camera rig for plant tracking |
-| **Anirudh Krishnakumar** | Data engineering, AI/RAG, backend | Python, C++, Java; AWS (GCP adaptable); interested in insurance and finance |
+| **Member A** | Hardware, environmental sensing, field deployment | Custom sensors at Canopy Systems; Alure LLC (Japanese beetle traps); grow-shelf camera rig for plant tracking |
+| **Member B** | Data engineering, AI/RAG, backend | Python, C++, Java; AWS (GCP adaptable); interested in insurance and finance |
 
 Additional members may join as the project evolves.
 
@@ -91,8 +91,8 @@ Subscribe for announcements: [xprize.org/get-involved](https://www.xprize.org/ge
 
 | Area | Owner |
 |---|---|
-| Hardware integration, sensors, cameras | Aditya |
-| GCP backend, Gemini agents, RAG, data pipeline | Anirudh |
+| Hardware integration, sensors, cameras | Member A |
+| GCP backend, Gemini agents, RAG, data pipeline | Member B |
 | Customer outreach and revenue | TBD — critical gap |
 
 ## Key links
